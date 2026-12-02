@@ -97,8 +97,6 @@ if(QT_FEATURE_jpeg AND NOT QT_FEATURE_system_tiff)
             ../../../3rdparty/libtiff/libtiff/tif_jpeg.c
         DEFINES
             JPEG_SUPPORT=1
-        LIBRARIES
-            WrapJpeg::WrapJpeg
     )
     if(NOT QT_FEATURE_system_jpeg)
         find_package(Qt6 COMPONENTS JpegPrivate)
